@@ -1,24 +1,19 @@
-# EcoAdvance — versão 6
+# EcoAdvance — versão 7
 
 ## Publicação no Netlify
-Extraia o ZIP e publique a pasta `site` inteira pela área de publicação manual em Deploys. Mantenha `index.html`, `assets` e `_headers` juntos. Não há instalação ou compilação. A entrega não altera automaticamente seu endereço público.
+Extraia o ZIP e envie a pasta `site` inteira pela área de publicação manual (Deploys). Mantenha `index.html`, `assets` e `_headers` juntos. Não há instalação ou compilação. A entrega não publica automaticamente no Netlify.
 
-## Ajustes aplicados
-- Excluída a seção Project video.
-- The project at a glance: 100 produtos certificados e 38 critérios novos ou revisados; demais indicadores preservados.
-- Excluída a frase sobre a perspectiva regional em A regional alliance.
-- Tabela What changed across seven areas atualizada e traduzida a partir da primeira imagem enviada, incluindo as referências à Ásia, 38 critérios, 17 MPMEs, produtos certificados, evidência climática e plataformas de continuidade. Mantido o total de 90 produtos nos países foco, conforme a imagem; o resumo mostra 100 conforme a instrução explícita.
-- Tabela Actors of the project atualizada e traduzida a partir da segunda imagem: cinco países, componente Regional e componente Global. México contém apenas SABG, como na imagem. Mantidos os nomes institucionais e as siglas fornecidos.
-- Países, Regional e Global reunidos no mesmo conjunto de controles. Removidos os três controles superiores e as legendas National components / LAC context.
-- País: somente o país selecionado verde; nomes visíveis e globo cinza.
-- Regional: toda LAC verde, sem nomes dos países; globo cinza.
-- Global: toda LAC cinza, sem nomes dos países; apenas globo verde.
-- Textos de Regional e Global mantidos como XX, aguardando o conteúdo que será enviado.
-- Excluída a frase Publications, practices and events from EcoAdvance.
-- Preservados os seis materiais clicáveis, idiomas, cinco highlights e seus links, design e ajustes anteriores.
+## Alterações de texto aplicadas
+1. Removido (EE) do primeiro parágrafo.
+2. Parágrafo introdutório da aliança substituído exatamente pelo texto fornecido, incluindo EPDs e comunicação de pegadas ambientais.
+3. Título da seção alterado para Alianza Ambiental de America, conforme solicitado. O rótulo Regional Alliance no menu foi preservado: a alteração solicitada se referia ao título da seção.
+4. Linha Climate evidence substituída exatamente pelo texto enviado, sem correções adicionais de redação.
+5. Removido Founding member of the Environmental Alliance of the Americas do painel México.
+6. Regional preenchido com os textos fornecidos: quatro itens em Policy and instruments e quatro em Tools, criteria and partnerships.
+7. Global preenchido com os textos fornecidos: três itens em Policy and instruments e sete em Tools, criteria and partnerships.
+8. Contrapartes do componente Regional em Actors of the project substituídas pela lista completa enviada, com oito países e suas instituições.
 
-## Verificações
-Números 100 e 38 conferidos no HTML. Sete linhas conferidas em cada tabela traduzida. Os cinco países e os estados Regional/Global foram testados: cores, nomes, painel correspondente e globo. Imagens carregadas e links internos verificados. Revisão visual da página em computador e celular. Ausência de rolagem horizontal em 390, 768 e 1440 px.
+## Preservação e verificações
+Todos os textos novos foram conferidos no HTML final, incluindo números, siglas e nomes institucionais. As folhas de estilo permanecem idênticas às da versão 6. Mantidos os seis materiais clicáveis, cinco highlights e seus links, indicadores 100/38, seletores de países e comportamento de cores do mapa e do globo. Os painéis Regional e Global usam a apresentação de duas colunas já existente; no celular, as colunas se empilham.
 
-## Pendências
-Textos dos componentes Regional e Global. O conteúdo detalhado dos cinco países foi preservado da versão anterior; a observação de revisão pela GIZ permanece, pois sua remoção não foi solicitada. Os dados novos são baseados nas imagens e instruções recebidas, não em validação externa. Os links externos continuam exatamente como fornecidos nas versões anteriores.
+Revisão visual realizada em computador e celular. Testados os painéis Regional/Global, suas cores, a seleção do México e ausência de rolagem horizontal em 390, 768 e 1440 px. Os dados recebidos foram aplicados como fornecidos, sem validação externa.
